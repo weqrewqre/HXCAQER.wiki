@@ -1,1 +1,2 @@
-HXCAQER
+In the start interface, you choose different levels to start with. Different levels correspond to different numbers of images. After starting, you will see 1, 2, 3, or 4 different patterns. Remember their appearance within the specified time, and wait for the transparency to decrease. You need to find the matching images from the multiple patterns above within the specified time to see how many points you can get!
+# **Email:[jowhqgqfkf@icloud.com](mailto:jowhqgqfkf@icloud.com)**
